@@ -1,6 +1,6 @@
 const { Sequelize } = require('sequelize');
 
-const database = 'bqtech';
+const database = 'bqtechdb';
 const username = 'bqtech';
 const password = 'bqtech';
 const host = 'localhost';
