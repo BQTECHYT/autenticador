@@ -1,0 +1,54 @@
+# =========================
+# Node
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Certificates & secrets
+# =========================
+certs/
+*.pem
+*.key
+*.crt
+
+# =========================
+# Docker (si no los necesitas versionar)
+# =========================
+docker/
+docker-compose.override.yml
+
+# =========================
+# OS & Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Build / cache
+# =========================
+dist/
+build/
+.cache/
+
+# =========================
+# Sequelize
+# =========================
+sequelize-meta.json
